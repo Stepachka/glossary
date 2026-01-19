@@ -29,7 +29,7 @@
 
 1.  **Клонируйте репозиторий:**
     ```bash
-    git clone [https://github.com/ВАШ_НИК/glossary-project.git](https://github.com/ВАШ_НИК/glossary-project.git)
+    git clone https://github.com/Stepachka/glossary.git
     cd glossary-project
     ```
 
